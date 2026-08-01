@@ -4,7 +4,7 @@ import MedicineCard from "./Card";
 
 function Search() {
 
-    const [search, setSearch]= useState ("0")
+    const [search, setSearch]= useState ("")
 
     const filteredMedicines=medicines.filter((medicine)=>
         medicine.name.toLowerCase().includes(search.toLowerCase())||
@@ -12,7 +12,7 @@ function Search() {
 );
  
 
-  return (
+  return ( 
     <div className="max-w-7xl mx-auto p-5">
       {/* Search Box */}
       <div className="mb-8">
