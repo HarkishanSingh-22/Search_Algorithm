@@ -1,5 +1,5 @@
 import { useState } from "react";
-import medicines from "../data/medsData.json";
+import medicines from "../Data/medsData.json";
 import MedicineCard from "./Card";
 
 function Search() {
